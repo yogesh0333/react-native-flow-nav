@@ -1,5 +1,7 @@
 # react-native-flow-nav
 
+[Engineering evidence and source links](docs/engineering-evidence.md)
+
 The easiest typed navigation API for React Native. Its route core has no runtime dependency on an older navigation engine, and adapters can target native navigation implementations.
 
 > Status: early v0.1. It is intentionally small and suitable for experimentation; do not use it in production yet.
